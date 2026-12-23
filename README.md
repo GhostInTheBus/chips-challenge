@@ -85,7 +85,3 @@ node test/route.js path/to/CHIPS.DAT 1 "WWNSS..."  # play a level from a move li
 * [Tile World](https://github.com/BR903/tworld) and [Lexy's Labyrinth](https://github.com/eevee/lexys-labyrinth) for showing it can be done. No code from either is used here.
 * The free tileset and the app icon are drawn from code in `tools/` and are part of this repo.
 * Code in this repo is MIT licensed, see [LICENSE](LICENSE).
-
-## Support
-
-If you like this, you can [buy me a coffee](https://buymeacoffee.com/ghostinthebus).
